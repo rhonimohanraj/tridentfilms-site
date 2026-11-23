@@ -127,6 +127,10 @@ Your highlight film runs 5 to 6 minutes and tells the story of the whole day, an
 
 Yes. Our coverage runs from getting ready through the formal dances, and the best moments from them go into your highlight film. If you want the dances as their own film, add the dances film when you book. Your first dance and parent dances are edited together and delivered in the same online gallery as the rest of your Winnipeg wedding films.
 
+### Can we post our wedding film on Instagram or YouTube?
+
+Yes. Every film is scored with music from licensed suppliers whose catalogues are cleared for commercial use, so you can post your teaser and highlight film on Instagram, Facebook or YouTube without the takedowns that unlicensed pop songs often get. Your films also arrive in a private online showcase, which is the easiest link to send to family in Winnipeg and further away.
+
 ### Where is Trident Films located in Winnipeg?
 
 Our Winnipeg base is at 425 Ballantrae Dr, Suite 110, Winnipeg, MB R3T 6H6. Most planning happens by phone or video call, so you can book a 30-minute call with us from anywhere. Reach us at +1-431-441-2676 or hello@tridenteventgroup.ca.
