@@ -123,10 +123,6 @@ Yes. We often film just past the Perimeter, at places like Bridges Golf Course i
 
 Your highlight film runs 5 to 6 minutes and tells the story of the whole day, and a short teaser comes with it for sharing. The ceremony film usually runs 20 to 30 minutes, so your vows stay uncut, and the toasts film runs about 45 minutes to an hour, with every speech from your Winnipeg reception in full. All of them arrive together in one private online gallery.
 
-### Can we get a separate film of our first dance and parent dances?
-
-Yes. Our coverage runs from getting ready through the formal dances, and the best moments from them go into your highlight film. If you want the dances as their own film, add the dances film when you book. Your first dance and parent dances are edited together and delivered in the same online gallery as the rest of your Winnipeg wedding films.
-
 ### Can we post our wedding film on Instagram or YouTube?
 
 Yes. Every film is scored with music from licensed suppliers whose catalogues are cleared for commercial use, so you can post your teaser and highlight film on Instagram, Facebook or YouTube without the takedowns that unlicensed pop songs often get. Your films also arrive in a private online showcase, which is the easiest link to send to family in Winnipeg and further away.
