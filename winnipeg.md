@@ -133,7 +133,7 @@ Our Winnipeg base is at 425 Ballantrae Dr, Suite 110, Winnipeg, MB R3T 6H6. Most
 
 ### What parts of our Winnipeg wedding day do you film?
 
-With the Essential Collection we film from bridal prep to the dances: 10 hours with two videographers, so you can each get ready in a different part of Winnipeg and both be filmed. That takes in the ceremony, your portraits, the grand entrance, the speeches, the first dance and the open dance floor. Send us your timeline and we'll map the coverage to it.
+With the Essential Collection we film from bridal prep to the dances: 10 hours with two videographers. That takes in the ceremony, your portraits, the grand entrance, the speeches, the first dance and the open dance floor. Send us your timeline and we'll map the coverage to it.
 
 Planning a wedding out west? Visit our page for a [wedding videographer in Brandon](https://www.tridentfilms.ca/brandon.html) and the Westman region, or see our [Regina wedding films](https://www.tridentfilms.ca/regina.html). Thinking about style first? Read [how to choose a wedding videographer in Manitoba](https://www.tridentfilms.ca/blog-choose-videographer.html).
 
