@@ -8,7 +8,7 @@ Cinematic wedding films for couples marrying in the Wheat City and across Westma
 
 [Check Your Date](https://www.tridentfilms.ca/inquiry.html)
 
-Trident Films is a wedding videography team serving Brandon, Manitoba, and the Westman region, including Virden, Souris and Neepawa. Our Essential Collection starts at $4,399 plus GST for 10 hours of coverage with two videographers, a teaser, a 5 to 6 minute highlight film, and full ceremony and toasts films. Trident Films Brandon is rated 4.7 on Google from 15 reviews. To check your date, call [+1-431-441-2676](tel:+14314412676) or send the [inquiry form](https://www.tridentfilms.ca/inquiry.html).
+Trident Films is a wedding videography team serving Brandon, Manitoba, and the Westman region, including Virden, Souris and Neepawa. Our Essential Collection starts at $4,399 plus GST for 10 hours of coverage with two videographers, a teaser, a 5 to 6 minute feature film, and full ceremony and toasts films. Trident Films Brandon is rated 4.7 on Google from 15 reviews. To check your date, call [+1-431-441-2676](tel:+14314412676) or send the [inquiry form](https://www.tridentfilms.ca/inquiry.html).
 
 ## Brandon in brief
 
@@ -25,7 +25,7 @@ What each option includes for a Brandon or Westman wedding, with starting prices
 
 | Package | Coverage | What's included | Starting price |
 |---|---|---|---|
-| Essential Collection | 10 hours, from getting ready to the dances | Two videographers, a 1-minute teaser, a 5 to 6 minute highlight film, the full ceremony film, the toasts film, and an online showcase for every film | $4,399 + GST |
+| Essential Collection | 10 hours, from getting ready to the dances | Two videographers, a 1-minute teaser, a 5 to 6 minute feature film, the full ceremony film, the toasts film, and an online showcase for every film | $4,399 + GST |
 | Shorter days and small weddings | Coverage shaped around your timeline | Films chosen to suit the day; we walk through the options on a call | Ask for a quote |
 | Travel across Westman | Virden, Souris, Neepawa, Minnedosa, Dauphin and rural venues | Listed as its own line on your quote | Ask for a quote |
 
@@ -95,7 +95,7 @@ We also cover Souris, Minnedosa, Carberry, Shilo and Boissevain. Travel is shown
 
 ### How much does a wedding videographer cost in Brandon?
 
-Our Essential Collection is $4,399 plus GST. It covers 10 hours with two videographers and includes a teaser, a 5 to 6 minute highlight film, and full ceremony and toasts films. A $1,500 retainer holds your date, and the balance is split into two payments, three months and fifteen days before the wedding. Travel outside Brandon is itemized on your quote.
+Our Essential Collection is $4,399 plus GST. It covers 10 hours with two videographers and includes a teaser, a 5 to 6 minute feature film, and full ceremony and toasts films. A $1,500 retainer holds your date, and the balance is split into two payments, three months and fifteen days before the wedding. Travel outside Brandon is itemized on your quote.
 
 ### How long until we receive our wedding film?
 
@@ -132,6 +132,10 @@ For most full wedding days, two is the better plan, and our Essential Collection
 ### Can we book video with photography, a DJ or a photo booth?
 
 Yes. Trident Films is part of Trident Event Group, which also runs Trident Studios for photography, Trident Music for DJs and Trident Photobooths. Booking several services with one team means one planning call, one shared timeline, and vendors who already know how to work around each other on the day.
+
+### Do we get our full ceremony and speeches on film?
+
+Yes. Alongside the 1-minute teaser and the 5 to 6 minute feature film, the Essential Collection gives you a ceremony film, usually 20 to 30 minutes so your vows stay uncut, and a toasts film with every speech in full, often 45 minutes to an hour. Those two are the films to send to family who couldn't make the trip to Brandon.
 
 Getting married in the capital region instead? See our page for a [wedding videographer in Winnipeg](https://www.tridentfilms.ca/winnipeg.html). Planning in Saskatchewan? We also film [weddings in Regina](https://www.tridentfilms.ca/regina.html). For the reasoning behind wedding film prices, read [why wedding film costs what it does](https://www.tridentfilms.ca/blog-why-film-costs.html).
 

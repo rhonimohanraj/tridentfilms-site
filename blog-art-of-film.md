@@ -28,7 +28,7 @@ We use wireless lavalier microphones on the groom and officiant, record directly
 
 ## Editing: Where the Story Is Actually Born
 
-The film you receive was assembled from somewhere between 6 and 14 hours of raw footage. The editorial process — choosing which moments to use, in what order, at what pace, against what music — is where the storytelling actually happens. It's also where the most time is spent. A typical highlight film represents 40 to 80 hours of editing work across multiple passes.
+The film you receive was assembled from somewhere between 6 and 14 hours of raw footage. The editorial process — choosing which moments to use, in what order, at what pace, against what music — is where the storytelling actually happens. It's also where the most time is spent. A typical feature film represents 40 to 80 hours of editing work across multiple passes.
 
 We pay particular attention to pacing: the relationship between the rhythm of the cut, the emotional arc of the music, and the content of the image. A fast cut works in one context and destroys the mood in another. We build films that breathe — that know when to slow down and let a moment land, and when to accelerate into a sequence that feels like pure joy.
 

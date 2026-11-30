@@ -8,12 +8,12 @@ Cinematic wedding films from the Exchange District to the edge of the Perimeter 
 
 [Check Your Date](https://www.tridentfilms.ca/inquiry.html)
 
-Trident Films is a wedding videography team serving Winnipeg and the Capital Region, including Selkirk, Steinbach and Stonewall. The Essential Collection starts at $4,399 plus GST for 10 hours with two videographers, a teaser, a 5 to 6 minute highlight film, and full ceremony and toasts films. We have filmed weddings at the Winnipeg Art Gallery, Bel Acres Golf & Country Club and Bridges Golf Course, and Trident Films Winnipeg is rated 5.0 on Google from 3 reviews. Call [+1-431-441-2676](tel:+14314412676) or use the [inquiry form](https://www.tridentfilms.ca/inquiry.html) to check your date.
+Trident Films is a wedding videography team serving Winnipeg and the Capital Region, including Selkirk, Steinbach and Stonewall. The Essential Collection starts at $4,399 plus GST for 10 hours with two videographers, a teaser, a 5 to 6 minute feature film, and full ceremony and toasts films. We have filmed weddings at the Winnipeg Art Gallery, Bel Acres Golf & Country Club and Bridges Golf Course, and Trident Films Winnipeg is rated 5.0 on Google from 3 reviews. Call [+1-431-441-2676](tel:+14314412676) or use the [inquiry form](https://www.tridentfilms.ca/inquiry.html) to check your date.
 
 ## Winnipeg at a glance
 
 - **Starting price:** $4,399 + GST for the Essential Collection.
-- **Your films:** teaser, highlight film, ceremony film and toasts film, shot by two videographers over 10 hours.
+- **Your films:** teaser, feature film, ceremony film and toasts film, shot by two videographers over 10 hours.
 - **Turnaround:** 16 to 20 weeks, delivered in one private online gallery.
 - **Where:** anywhere in Winnipeg, plus Selkirk, Steinbach, Stonewall, Oak Bluff, Headingley and Gimli.
 - **Lead time:** your date is held from the moment the agreement is signed and the $1,500 retainer is paid, so book once your venue is set.
@@ -25,7 +25,7 @@ Packages and starting prices for Winnipeg and Capital Region weddings, in Canadi
 
 | Package | Coverage | What's included | Starting price |
 |---|---|---|---|
-| Essential Collection | 10 hours, from getting ready to the dances | Two videographers, a 1-minute teaser, a 5 to 6 minute highlight film, the full ceremony film, the toasts film, and an online showcase for every film | $4,399 + GST |
+| Essential Collection | 10 hours, from getting ready to the dances | Two videographers, a 1-minute teaser, a 5 to 6 minute feature film, the full ceremony film, the toasts film, and an online showcase for every film | $4,399 + GST |
 | Elopements and shorter days | Fewer hours, built around your plans | The films that fit your day, agreed together on a call | Ask for a quote |
 | Venues past the Perimeter | Starbuck, Oakbank, Selkirk, Steinbach, Gimli and the Interlake | Travel shown as a separate line | Ask for a quote |
 
@@ -93,7 +93,7 @@ To start, call +1-431-441-2676 or send the [inquiry form](https://www.tridentfil
 
 ### How much does a wedding videographer cost in Winnipeg?
 
-Trident Films' Essential Collection costs $4,399 plus GST. That includes 10 hours of coverage, two videographers, a 1-minute teaser, a 5 to 6 minute highlight film, and the full ceremony and toasts films. You hold your date with a $1,500 retainer and pay the rest in two equal instalments before the wedding. Venues outside the city may add travel.
+Trident Films' Essential Collection costs $4,399 plus GST. That includes 10 hours of coverage, two videographers, a 1-minute teaser, a 5 to 6 minute feature film, and the full ceremony and toasts films. You hold your date with a $1,500 retainer and pay the rest in two equal instalments before the wedding. Venues outside the city may add travel.
 
 ### How long until we receive our wedding film?
 
@@ -121,15 +121,19 @@ Yes. We often film just past the Perimeter, at places like Bridges Golf Course i
 
 ### How long are the films in our Winnipeg wedding package?
 
-Your highlight film runs 5 to 6 minutes and tells the story of the whole day, and a short teaser comes with it for sharing. The ceremony film usually runs 20 to 30 minutes, so your vows stay uncut, and the toasts film runs about 45 minutes to an hour, with every speech from your Winnipeg reception in full. All of them arrive together in one private online gallery.
+Your feature film runs 5 to 6 minutes and tells the story of the whole day, and a short teaser comes with it for sharing. The ceremony film usually runs 20 to 30 minutes, so your vows stay uncut, and the toasts film runs about 45 minutes to an hour, with every speech from your Winnipeg reception in full. All of them arrive together in one private online gallery.
 
 ### Can we post our wedding film on Instagram or YouTube?
 
-Yes. Every film is scored with music from licensed suppliers whose catalogues are cleared for commercial use, so you can post your teaser and highlight film on Instagram, Facebook or YouTube without the takedowns that unlicensed pop songs often get. Your films also arrive in a private online showcase, which is the easiest link to send to family in Winnipeg and further away.
+Yes. Every film is scored with music from licensed suppliers whose catalogues are cleared for commercial use, so you can post your teaser and feature film on Instagram, Facebook or YouTube without the takedowns that unlicensed pop songs often get. Your films also arrive in a private online showcase, which is the easiest link to send to family in Winnipeg and further away.
 
 ### Where is Trident Films located in Winnipeg?
 
 Our Winnipeg base is at 425 Ballantrae Dr, Suite 110, Winnipeg, MB R3T 6H6. Most planning happens by phone or video call, so you can book a 30-minute call with us from anywhere. Reach us at +1-431-441-2676 or hello@tridenteventgroup.ca.
+
+### What parts of our Winnipeg wedding day do you film?
+
+With the Essential Collection we film from bridal prep to the dances: 10 hours with two videographers. That takes in the ceremony, your portraits, the grand entrance, the speeches, the first dance and the open dance floor. Send us your timeline and we'll map the coverage to it.
 
 Planning a wedding out west? Visit our page for a [wedding videographer in Brandon](https://www.tridentfilms.ca/brandon.html) and the Westman region, or see our [Regina wedding films](https://www.tridentfilms.ca/regina.html). Thinking about style first? Read [how to choose a wedding videographer in Manitoba](https://www.tridentfilms.ca/blog-choose-videographer.html).
 
