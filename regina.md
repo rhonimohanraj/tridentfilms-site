@@ -1,4 +1,4 @@
-# Trident Films — Wedding Videography in Regina, SK
+# Wedding Videographer in Regina, SK | Trident Films
 
 Cinematic Wedding Films *crafted with soul.*
 
