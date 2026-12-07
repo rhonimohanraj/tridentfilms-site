@@ -137,6 +137,10 @@ With the Essential Collection we film from bridal prep to the dances: 10 hours w
 
 Planning a wedding out west? Visit our page for a [wedding videographer in Brandon](https://www.tridentfilms.ca/brandon.html) and the Westman region, or see our [Regina wedding films](https://www.tridentfilms.ca/regina.html). Thinking about style first? Read [how to choose a wedding videographer in Manitoba](https://www.tridentfilms.ca/blog-choose-videographer.html).
 
+### Do you film weddings at the Winnipeg Art Gallery?
+
+Yes. The Rosnoskis' 8:48 feature film on this page is from their WAG wedding in August 2025, and we filmed two more weddings there in July and August 2026. A WAG wedding books the same Essential Collection as any other Winnipeg venue: 10 hours, two videographers, and full ceremony and toasts films.
+
 ## Let's film your *Winnipeg wedding.*
 
 Tell us your date, your venue and the people who matter most. We will come back with availability and a quote.

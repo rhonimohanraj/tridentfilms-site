@@ -139,6 +139,10 @@ Yes. Alongside the 1-minute teaser and the 5 to 6 minute feature film, the Essen
 
 Getting married in the capital region instead? See our page for a [wedding videographer in Winnipeg](https://www.tridentfilms.ca/winnipeg.html). Planning in Saskatchewan? We also film [weddings in Regina](https://www.tridentfilms.ca/regina.html). For the reasoning behind wedding film prices, read [why wedding film costs what it does](https://www.tridentfilms.ca/blog-why-film-costs.html).
 
+### When do we plan the filming for our Brandon wedding?
+
+One to three weeks before the wedding. Timeline guidance is part of the Essential Collection: we go over your schedule, the key people and the moments that matter most, then place our two videographers around them, from getting ready to the church or outdoor ceremony and the reception hall. If your Brandon day includes a first look or a sunset portrait break, we build the coverage around it.
+
 ## Tell us about your *Brandon wedding.*
 
 Send your date, venue and what you would love to remember. We will reply with availability and a quote.
