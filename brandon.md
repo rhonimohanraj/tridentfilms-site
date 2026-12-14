@@ -143,6 +143,10 @@ Getting married in the capital region instead? See our page for a [wedding video
 
 One to three weeks before the wedding. Timeline guidance is part of the Essential Collection: we go over your schedule, the key people and the moments that matter most, then place our two videographers around them, from getting ready to the church or outdoor ceremony and the reception hall. If your Brandon day includes a first look or a sunset portrait break, we build the coverage around it.
 
+### Do you film weddings at Oakland Estate near Brandon?
+
+Yes. Oakland Estate, south of Brandon in the RM of Oakland-Wawanesa, was the venue we filmed most in 2026: six weddings between June and the end of August, after our first there in September 2025. If you're booking it, tell us where the ceremony, portraits and reception sit on the property, and we'll plan the coverage and the ceremony audio around that layout.
+
 ## Tell us about your *Brandon wedding.*
 
 Send your date, venue and what you would love to remember. We will reply with availability and a quote.
