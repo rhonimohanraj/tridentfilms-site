@@ -39,7 +39,7 @@ Planning a wedding in Brandon or anywhere in Westman? Meet your [wedding videogr
 
 A glimpse into the love stories we've been honoured to document across Manitoba and beyond.
 
-- **The Kilmurys** — Pineridge Hollow — Wedding (https://galleries.vidflow.co/videos/30901e19)
+- **The Kilmurys** — Pineridge Hollow — Wedding (https://youtu.be/x7pqTYKbnr4)
 - **Mackenzie & Lindsay** — Private Farm — Wedding (https://galleries.vidflow.co/videos/i996y3hq)
 - **Michael & Serena Gawryluk** — Bel Acres Golf & Country Club — Wedding (https://galleries.vidflow.co/videos/gt12jnu5)
 - **The Rosnoskis** — Winnipeg Art Gallery — Wedding (https://galleries.vidflow.co/videos/966abdb5)
