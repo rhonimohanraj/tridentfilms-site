@@ -34,10 +34,10 @@ From intimate backyard weddings to cinematic destination celebrations, our missi
 A glimpse into the love stories we've been honoured to document across Manitoba and beyond.
 
 - **The Kilmurys** — Pineridge Hollow — Wedding (https://youtu.be/x7pqTYKbnr4)
-- **Mackenzie & Lindsay** — Private Farm — Wedding (https://galleries.vidflow.co/videos/i996y3hq)
-- **Michael & Serena Gawryluk** — Bel Acres Golf & Country Club — Wedding (https://galleries.vidflow.co/videos/gt12jnu5)
-- **The Rosnoskis** — Winnipeg Art Gallery — Wedding (https://galleries.vidflow.co/videos/966abdb5)
-- **The LeBlancs** — Bridges Golf Course — Wedding (https://galleries.vidflow.co/videos/t6zrpuvv)
+- **Mackenzie & Lindsay** — Private Farm — Wedding (https://youtu.be/JHTXGEAc_7Y)
+- **Michael & Serena Gawryluk** — Bel Acres Golf & Country Club — Wedding (https://youtu.be/BleW8zrTEUw)
+- **The Rosnoskis** — Winnipeg Art Gallery — Wedding (https://youtu.be/VczKi98rXoU)
+- **The LeBlancs** — Bridges Golf Course — Wedding (https://youtu.be/mHT5iPPfUTs)
 
 ## Real words from real couples
 
