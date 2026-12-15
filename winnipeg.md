@@ -141,6 +141,10 @@ Planning a wedding out west? Visit our page for a [wedding videographer in Brand
 
 Yes. The Rosnoskis' 8:48 feature film on this page is from their WAG wedding in August 2025, and we filmed two more weddings there in July and August 2026. A WAG wedding books the same Essential Collection as any other Winnipeg venue: 10 hours, two videographers, and full ceremony and toasts films.
 
+### Do you film weddings at St. Boniface Golf Club?
+
+Yes. We filmed a wedding at St. Boniface Golf Club on Rue Youville in August 2025 and another there in July 2026. If you plan portraits out on the course as well as dinner and speeches in the clubhouse, tell us during timeline planning and we'll plan the coverage for both, then confirm the toast microphones with your DJ or the club's event team before the day.
+
 ## Let's film your *Winnipeg wedding.*
 
 Tell us your date, your venue and the people who matter most. We will come back with availability and a quote.
