@@ -16,12 +16,12 @@ Winnipeg and surrounding communities (Headingley, Oak Bluff, Selkirk, Steinbach)
 
 ## The team
 
-- Aidan Froese — Videographer · Editor
-- Alex Thacker — Videographer · Editor
-- Max Gonzales — Videographer · Editor
-- Annie Wurtz — Videographer
-- Joey Simms — Sales Manager · Host
-- Rhoni Mohanraj — Co-Founder
+- Aidan — Videographer · Editor
+- Alex — Videographer · Editor
+- Max — Videographer · Editor
+- Annie — Videographer
+- Joey — Sales Manager · Host
+- Rhoni — Co-Founder
 
 ## Part of Trident Event Group
 
