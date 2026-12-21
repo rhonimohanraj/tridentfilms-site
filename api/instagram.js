@@ -1,8 +1,8 @@
 // Latest @tridentfilms posts for the homepage "From the feed" grid.
-// feed.json is published to public B2 every 30 min by a1 (Automation/ig-feed-sync).
-// Proxied here because B2 sends no CORS headers; edge-cached 5 min.
+// feed.json is published to public Cloudflare R2 (share-eu) by a1 (Automation/ig-feed-sync).
+// Proxied here because the bucket sends no CORS headers; edge-cached 5 min.
 
-const FEED_URL = 'https://f006.backblazeb2.com/file/teg-share/assets/websites/tridentfilms/instagram/feed.json';
+const FEED_URL = 'https://share-eu.tridenteventgroup.ca/assets/websites/tridentfilms/instagram/feed.json';
 
 module.exports = async (req, res) => {
   try {
