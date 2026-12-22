@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/:page(winnipeg|brandon|regina|book|inquiry|our-thoughts|blog-[a-z-]+)", "destination": "/:page.html", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/tylertinowedding", "destination": "/tylertinowedding.html" },
     { "source": "/about", "destination": "/about.html" },
