@@ -145,6 +145,10 @@ Yes. The Rosnoskis' 8:48 feature film on this page is from their WAG wedding in 
 
 Yes. We filmed a wedding at St. Boniface Golf Club on Rue Youville in August 2025 and another there in July 2026. If you plan portraits out on the course as well as dinner and speeches in the clubhouse, tell us during timeline planning and we'll plan the coverage for both, then confirm the toast microphones with your DJ or the club's event team before the day.
 
+### Do you film weddings at Starlit Point near Winnipeg?
+
+Yes. Starlit Point, on Highway 75 at Aubigny, south of Winnipeg, is one of the venues we film most around the city: a wedding there in September 2025, then two more in August and September 2026. If you get ready in Winnipeg, tell us during timeline planning so the drive is built into your coverage, and we'll confirm the ceremony and toast microphones with your DJ or the venue before the day.
+
 ## Let's film your *Winnipeg wedding.*
 
 Tell us your date, your venue and the people who matter most. We will come back with availability and a quote.
